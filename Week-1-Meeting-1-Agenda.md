@@ -21,7 +21,7 @@ Coordinates and assists with all tasks.
 * __Senior developer__ guides resolution of merge conflicts.
 
 * __Usability lead__ creates wireframes.
-
+The Usability Lead’s role is to capture User’s Experience of the overall project from beginning to end. To be the user’s advocate in the development process, perform user research, testing and set user standards for the project. The usability lead aids in project requirements and assists the team in design conception with the use of wireframes or prototypes. Leads the testing process to ensure the effectiveness of the design and determines if goals are met through user testing. Usability Lead will evaluate the success of the project as a whole to verify if the project accomplishes requirement goals, determines if users are satisfied, and evaluates project outcomes.
 * __Test expert creates test cases.__
 
 
