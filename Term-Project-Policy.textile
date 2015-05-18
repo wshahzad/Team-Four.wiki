@@ -1,7 +1,3 @@
-__Draft__
-__Term Project Policy__
-***
-
 1.	Our product is a specialized web site focused on providing loan and grant information for businesses and entrepreneurs via interactive search tools and intuitive user design. 
 
 2.	Our product is not just a search engine, it is a personal assistant that can find any loan and grant information that users may need to make informed decisions. 
