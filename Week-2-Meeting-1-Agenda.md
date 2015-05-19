@@ -1,0 +1,31 @@
+###1. __Document five users (personas)__
+     * Personas can be humans or non-humans
+### 2. __Converge on five user requirements in canonical form in Pivotal__
+     * Functional or Non-Functional Requirements?  
+### 3. Specifications
+**Home Page**  
+This page will be starting point for any user, it could have two version one for the users who first time visits and 2nd for the returning users.  
+
+**Main Navigation**  
+Following will be the options available in navigation bar on all the web pages.  
+* Home
+* Advance Search
+* My History
+* About & Contact Us
+
+**Home Page - First time access:**  
+When a new user will first time access the home page he/she will be presented with a search box and search button. After entering the keyword a search will be made to SBA provided APi, the results will be returned and display on the screen.
+The search made will be saved in local storage, to maintain user search history. There will be no expire date set on history storage in local storage.
+
+**Home Page - Returning user access:**   
+When a user will return to home page, he will have same search box and search button, and with the last search made on the web site. 
+Advance Search Link Page:
+Advance search page will provide more options to refine the search such as govt. type, loan type, industry, state etc. Making the search form this page will return same type of listing like home page, and will maintain the last searched history in local storage.
+Search Result Listing
+The page will provide list of returned result with a summary, and a hyperlink to see the details on a separate page (Loan Details page).
+My History 
+This page will show all search made without the results, but when clicked on a search result it will re-run the search and bring fresh results.
+About and Contact Us
+A form based page to accept end users queries.
+ 
+
