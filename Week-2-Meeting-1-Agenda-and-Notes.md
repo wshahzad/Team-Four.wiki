@@ -1,5 +1,11 @@
 ###1. __Document five users (personas)__
-     * Personas can be humans or non-humans -  guest/visitor/public user; registered user (user who has an account with the website); system user/power user/super user (person who manages the website); support (respond to requests/issues); Web API or SBA Web API (system that feeds data to the website).
+     * Personas can be humans or non-humans  
+* guest/visitor/public user;  
+* registered user (user who has an account with the website);   
+* system user/power user/super user (person who manages the website);   
+* support (respond to requests/issues);   
+* Web API or SBA Web API (system that feeds data to the website).  
+
 - How about the developer??? (question)
 
 ### 2. __Converge on five user requirements in canonical form in Pivotal__
