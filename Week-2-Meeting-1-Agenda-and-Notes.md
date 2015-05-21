@@ -1,7 +1,17 @@
 ###1. __Document five users (personas)__
-     * Personas can be humans or non-humans
+     * Personas can be humans or non-humans -  guest/visitor/public user; registered user (user who has an account with the website); system user/power user/super user (person who manages the website); support (respond to requests/issues); Web API or SBA Web API (system that feeds data to the website).
+- How about the developer??? (question)
+
 ### 2. __Converge on five user requirements in canonical form in Pivotal__
      * Functional or Non-Functional Requirements?  
+     * as a <persona>, I want to <requirements>, so that <reason>    
+- as a public user,I want to be able to search for...so that...   
+- as a registered user, I want to be able to log into my account.  
+- as a registered user, I want to be able to see my saved searches, so I can see my favorites.  
+- as a public user, I want to be able to register on the website so that i can store my searches.  
+- as a registered user, I want to be able to see my search history.....  
+
+
 ### 3. Specifications
 **Home Page**  
 This page will be starting point for any user, it could have two version one for the users who first time visits and 2nd for the returning users.  
@@ -28,4 +38,3 @@ This page will show all search made without the results, but when clicked on a s
 About and Contact Us
 A form based page to accept end users queries.
  
-
