@@ -6,7 +6,9 @@
 * support (respond to requests/issues);   
 * Web API or SBA Web API (system that feeds data to the website).  
 
-- How about the developer??? (question)
+- How about the developer??? (question)   
+- Do we submit a word doc of personas/requirements in the discussion board?  (question)
+
 
 ### 2. __Converge on five user requirements in canonical form in Pivotal__
      * Functional or Non-Functional Requirements?  
