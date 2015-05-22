@@ -6,8 +6,8 @@
 * support (respond to requests/issues);   
 * Web API or SBA Web API (system that feeds data to the website).  
 
-- How about the developer??? (question)   
-- Do we submit a word doc of personas/requirements in the discussion board?  (question)
+- How about the developer??? (question)   -****if the story has to do with fixing bugs or internal story then the developer could be a persona.   ****
+- Do we submit a word doc of personas/requirements in the discussion board?  (question) - _**We can submit a word document to the discussion board. We can also add links to our documents here in GitHub and Pivotal Tracker.**_  
 
 
 ### 2. __Converge on five user requirements in canonical form in Pivotal__
