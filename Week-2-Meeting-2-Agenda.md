@@ -7,4 +7,7 @@
 * Add the requirements to the Personas Document for submission.
 
 ### Review development work/demo
+* Discuss with Waseem and Marvin 
+
+### Submit the personas and requirements to the Blackboard discussion board.
  
