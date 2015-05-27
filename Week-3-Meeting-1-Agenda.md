@@ -21,3 +21,7 @@
   * Definition of Done, 
   * Issues/Bugs, 
   * Application
+
+### Development Progress
+* Discuss with Waseem and Marvin
+* Demo?
