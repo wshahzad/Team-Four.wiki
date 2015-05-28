@@ -9,19 +9,20 @@
 * An estimate is a recorded measurement of the effort necessary to complete a user story.  
 * Estimate the stories.
 * Is Estimate in Pivotal Tracker sufficient? Howe do we deliver the estimation for this week?
+* Can we do more than 3 story points in Pivotal Tracker?
  
 ### Compile the list of configuration items  
 * CI List itself has a version number, date, owner, repository.
 * [CI List example](https://onlinecampus.bu.edu/bbcswebdav/pid-3191085-dt-content-rid-10784304_1/courses/15sum1metcs633sol/module2/allpages.htm)  
 * Configuration Items
   * Documents (Project Scope document, Requirements document, Personas Document), 
-  * Software (SQL Server, Visual Studio 2013, GitHub tools), 
+  * Software (MS SQL Express Server 2014 , Visual Studio 2013, IIS 7.0, GitHub tools), 
   * Hardware (Servers), 
   * Database (SBA API), 
-  * Definition of Done, 
   * Issues/Bugs, 
   * Application
+  * UML diagram and use case requirement document
 
 ### Development Progress
 * Discuss with Waseem and Marvin
-* Demo?
+* Demo - Every Wed (end of weekly Sprint)
