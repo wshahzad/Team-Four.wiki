@@ -8,3 +8,4 @@
 ### Update from Developers
 
 ### Where do we submit the deliverables for week 3?
+* Submit in discussion board. Final submission will be at the end of the class.
