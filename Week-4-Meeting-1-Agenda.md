@@ -6,6 +6,7 @@
 ### Document State Transitions
 * Create a State Diagram  
 * How many State Diagrams do we need?
+* [Example](https://onlinecampus.bu.edu/webapps/blackboard/execute/displayLearningUnit?course_id=_24675_1&content_id=_3229345_1&framesetWrapped=true)
 
 ### Review facilitator's feedback so far (document posted in GitHub docs)
 
