@@ -11,4 +11,6 @@
 * Working website functionality
 * Submit the Word document before the presentation for the facilitator to review
 * All  team members should participate in the presentations; seamless flow between members during the presentation
-* Set presentation date and time
+* Set presentation date and time - 4pm EST presentation ; we meet at 3:30pm EST
+* Presentation practice - Saturday 1pm EST - an hour
+* Word Report - post for review by Friday, Send to Rich on Sat
