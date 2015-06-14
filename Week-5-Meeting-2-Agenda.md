@@ -1,5 +1,5 @@
 ### Review  Mocks ups - Wire frames  
-* specility vs specialty  
+* fix a couple  of typos - specility vs specialty; military on the the advance search screenshot
 
 ### Update Pivotal Tracker  
 ### Discuss Test Cases
