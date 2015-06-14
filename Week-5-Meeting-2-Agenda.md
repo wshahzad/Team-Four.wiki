@@ -1,0 +1,12 @@
+### Review  Mocks ups - Wire frames
+### Update Pivotal Tracker
+### Discuss Test Cases
+### Update from Developers
+### Presentations
+* Word documents - cover page, headers, table of  contents, no links
+* Report for CIO; less technical
+* Artifacts of the project
+* Working website functionality
+* Submit the Word document before the presentation for the facilitator to review
+* All  team members should participate in the presentations; seamless flow between members during the presentation
+* Set presentation date and time
