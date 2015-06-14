@@ -4,6 +4,8 @@
 ### Update Pivotal Tracker  
 ### Discuss Test Cases
 ### Update from Developers
+* final code review before demo
+
 ### Presentations
 * Word documents - cover page, headers, table of  contents, no links
 * Report for CIO; less technical
